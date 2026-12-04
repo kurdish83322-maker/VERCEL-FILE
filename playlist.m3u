@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="کەنالی ١" group-title="My Channels",کەنالی ١
+https://my-channel.vercel.app/video_1.mp4
+#EXTINF:-1 tvg-name="کەنالی ١" group-title="My Channels",کەنالی ١
+https://my-channel.vercel.app/Sen_inan_ki_ben_kendimi_unutsam_hic_bir_zaman_seni_unutmam_Fer.mp4
